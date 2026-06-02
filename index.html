@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menche Dimova - CV</title>
+    <style>
+        :root {
+            --color-navy: #0d233a;
+            --color-blue-accent: #0066ff;
+            --color-text-dark: #333333;
+            --color-text-grey: #666666;
+            --color-light-grey: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--color-text-dark);
+            background-color: #f4f4f4;
+            line-height: 1.5;
+        }
+
+        .cv-wrapper {
+            display: flex;
+            min-height: 100vh;
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            width: 35%;
+            background-color: var(--color-navy);
+            color: #ffffff;
+            padding: 40px 25px;
+        }
+
+        .profile-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: #ffffff;
+        }
+
+        .sidebar-heading {
+            font-size: 1.1em;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 30px 0 15px 0;
+            padding-left: 10px;
+            border-left: 4px solid var(--color-blue-accent);
+        }
+
+        .contact-info p {
+            font-size: 13px;
+            margin-bottom: 12px;
+            color: #e0e0e0;
+            word-break: break-all;
+        }
+
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #e0e0e0;
+        }
+
+        .main-content {
+            width: 65%;
+            padding: 40px 40px;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            color: var(--color-navy);
+            font-size: 2.2em;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .job-title {
+            color: var(--color-text-grey);
+            font-style: italic;
+            font-size: 1.2em;
+            margin-bottom: 25px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: var(--color-navy);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--color-light-grey);
+        }
+
+        .icon {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: var(--color-blue-accent);
+            margin-right: 10px;
+        }
+
+        .education-entry {
+            margin-bottom: 20px;
+        }
+
+        .edu-title {
+            font-weight: bold;
+            color: var(--color-text-dark);
+            font-size: 1.05em;
+        }
+
+        .edu-institution {
+            color: var(--color-text-grey);
+            font-size: 0.95em;
+        }
+
+        .edu-gpa {
+            color: var(--color-blue-accent);
+            font-style: italic;
+            font-size: 0.9em;
+            margin-top: 2px;
+        }
+
+        @media (max-width: 600px) {
+            .cv-wrapper {
+                flex-direction: column;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+            }
+            .sidebar {
+                padding: 30px 20px;
+            }
+            .main-content {
+                padding: 30px 20px;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+            }
+            .cv-wrapper {
+                box-shadow: none;
+                max-width: 100%;
+            }
+            @page {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-wrapper">
+    <div class="sidebar">
+        <div class="profile-container">
+            <img class="profile-photo" src="image.jpg" alt="Menche Dimova Profile Photo">
+        </div>
+
+        <h3 class="sidebar-heading">Contact</h3>
+        <div class="contact-info">
+            <p>Email: menchedimova@gmail.com</p>
+            <p>Phone: +389 76 227311</p>
+            <p>Address: Boris Trajkovski 25</p>
+        </div>
+
+        <h3 class="sidebar-heading">Skills</h3>
+        <ul class="skills-list">
+            <li>Microsoft Office Tools</li>
+            <li>Teamwork and collaboration</li>
+            <li>Creativity</li>
+            <li>Critical thinking</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Menche Dimova</h1>
+        <p class="job-title">E-business Professional</p>
+
+        <div class="section-heading">
+            <span class="icon"></span> Education
+        </div>
+
+        <div class="education-entry">
+            <p class="edu-title">Bachelor Student in E-business</p>
+            <p class="edu-institution">Ss. Cyril and Methodius University - Faculty of Economics, Skopje</p>
+            <p class="edu-gpa">GPA: 8.4/10</p>
+        </div>
+
+        <div class="education-entry">
+            <p class="edu-title">Secondary School Education</p>
+            <p class="edu-institution">Ss. Cyril and Methodius, Negotino</p>
+        </div>
+
+        <div class="education-entry">
+            <p class="edu-title">Primary School Education</p>
+            <p class="edu-institution">OOU Goce Delchev, Negotino</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
